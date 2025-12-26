@@ -1,0 +1,55 @@
+/* assets/style.css */
+body {
+    background-color: #0f0f15 !important;
+    color: #e0e0ff;
+}
+
+.card {
+    background: rgba(30, 30, 46, 0.7) !important;
+    border: 1px solid #3a3a5a;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.btn-success {
+    background: linear-gradient(120deg, #00c6ff, #0072ff);
+    border: none;
+}
+
+.plot-container {
+    background: #12121e !important;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Style the dropdown control */
+.Select-control {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+    border-color: #4e79a7 !important;
+}
+
+/* Style the dropdown menu (the expanded list) */
+.Select-menu-outer {
+    background-color: #1e1e1e !important;
+    border: 1px solid #4e79a7 !important;
+    color: #e0e0e0 !important;
+}
+
+/* Style each option */
+.Select-option {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0 !important;
+}
+
+/* Hover effect */
+.Select-option.is-focused {
+    background-color: #2a2a2a !important;
+    color: white !important;
+}
+
+/* Multi-value tags */
+.Select-value {
+    background-color: #2a2a2a !important;
+    color: white !important;
+}
